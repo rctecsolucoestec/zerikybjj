@@ -247,7 +247,7 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 /* Kids */
 .kids-photo { margin: 32px 0 0; }
 .kids-photo img {
-  width: 100%; height: auto; aspect-ratio: 1520 / 650; object-fit: cover;
+  width: 100%; height: auto; aspect-ratio: 1200 / 512; object-fit: cover;
   border-radius: var(--radius); box-shadow: 0 20px 50px rgba(0, 0, 0, .18);
 }
 #kids .lead { max-width: 720px; }

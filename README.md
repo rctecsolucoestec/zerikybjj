@@ -15,7 +15,6 @@ assets/           logo e ícones
 
 ## O que ainda falta (marcado entre [colchetes] no site)
 
-- Endereço do polo Palhoça
 - Dias, horários e faixa etária das turmas (em `js/main.js`, lista `TURMAS`)
 - Idade mínima do Kids e se os pais podem assistir
 - Tabela de planos
